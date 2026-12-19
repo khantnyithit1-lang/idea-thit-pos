@@ -1,0 +1,29 @@
+/* Dark / Light / Auto Theme Variables */
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #07090e;
+  --bg-surface: #0d1017;
+  --bg-elevated: #141822;
+  --bg-hover: #1b2130;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="light"] {
+  --brand-primary: #ea580c;
+  --brand-primary-hover: #f97316;
+  --bg-canvas: #f4f6f9;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f8fafc;
+  --bg-hover: #eef2f6;
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.16);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --shadow-card: 0 6px 20px rgba(15, 23, 42, 0.07);
+}

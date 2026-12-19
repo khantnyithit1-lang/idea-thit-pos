@@ -1,0 +1,9 @@
+{
+  "name": "iDea Thit POS — Retail & Cafe",
+  "short_name": "iDea Thit POS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07090e",
+  "theme_color": "#ff5a1f",
+  "description": "Hybrid Retail and Cafe/F&B Point of Sale by iDea Thit Digital Solution"
+}
