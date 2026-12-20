@@ -1,0 +1,8 @@
+{
+  "name": "iDea Thit POS — Universal Business System",
+  "short_name": "iDea Thit POS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07090e",
+  "theme_color": "#ff5a1f"
+}

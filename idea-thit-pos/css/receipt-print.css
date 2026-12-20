@@ -1,0 +1,20 @@
+@media print {
+  body * { visibility: hidden !important; }
+  .print-area, .print-area * { visibility: visible !important; }
+  .print-area {
+    display: block !important;
+    position: absolute;
+    left: 0; top: 0;
+    width: 76mm;
+    padding: 4mm;
+    font-family: 'Inter', 'Pyidaungsu', 'Noto Sans Myanmar', monospace;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #000000;
+    background: #ffffff;
+  }
+  .r-center { text-align: center; }
+  .r-line { border-top: 1px dashed #000; margin: 6px 0; }
+  .r-row { display: flex; justify-content: space-between; gap: 8px; }
+  .r-bold { font-weight: 700; }
+}

@@ -1,0 +1,54 @@
+/* iDea Thit POS — Design Tokens & Myanmar Typography */
+:root {
+  --brand-primary: #ff5a1f;
+  --brand-primary-hover: #ff7847;
+  --brand-glow: rgba(255, 90, 31, 0.25);
+  --brand-soft: rgba(255, 90, 31, 0.13);
+
+  --success: #10b981;
+  --success-soft: rgba(16, 185, 129, 0.14);
+  --warning: #f59e0b;
+  --warning-soft: rgba(245, 158, 11, 0.15);
+  --danger: #ef4444;
+  --danger-soft: rgba(239, 68, 68, 0.14);
+  --info: #38bdf8;
+  --info-soft: rgba(56, 189, 248, 0.14);
+
+  --font-sans: 'Inter', 'Pyidaungsu', 'Noto Sans Myanmar', 'Padauk', sans-serif;
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  --sidebar-w: 248px;
+  --topbar-h: 64px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.65;
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+:lang(my) {
+  letter-spacing: 0 !important;
+  line-height: 1.85;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
